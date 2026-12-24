@@ -1,0 +1,11 @@
+# Exact versions used in CI, for Python 3.11 and 3.12. Made with uv pip compile from pyproject.toml.
+# Use as a constraints file: pip install -e ".[dev]" -c requirements-lock.txt
+colorama==0.4.6 ; sys_platform == 'win32'
+coverage==7.18.0
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+pygments==2.21.1
+pytest==9.2.0
+pytest-cov==7.1.0
+ruff==0.17.8
