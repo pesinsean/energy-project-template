@@ -44,6 +44,10 @@ ruff check . && ruff format --check .
 - **Conversions live in one place.** A reviewer can check `units.py` once instead of searching through notebooks.
 - **Raw data stays out of the repository.** `data/raw/` is ignored by Git, because many datasets can't be republished.
 
+## About
+
+Sean Pesin and Claude built this template together.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
