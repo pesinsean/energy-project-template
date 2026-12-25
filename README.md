@@ -33,7 +33,7 @@ ruff check . && ruff format --check .
 
 1. Copy this repository. On GitHub, use the **Use this template** button if it is shown.
 2. Rename `src/energy_project`, and change the name everywhere it appears in `pyproject.toml`, `src/` and `tests/`.
-3. Move `docs/PROJECT_README.md` to `README.md` and fill it in.
+3. Move `docs/PROJECT_README.md` to `README.md` and fill it in. Every project README needs a background section, a link to the original work if it can be shared, a method, a check against published numbers and its limits.
 4. Add a row to `DATA_SOURCES.md` for each dataset before using it.
 5. Update the name and year in `LICENSE`.
 6. After adding a package to `pyproject.toml`, rebuild the pinned versions: `uv pip compile pyproject.toml --extra dev --universal --python-version 3.11 --no-annotate -o requirements-lock.txt`
@@ -46,7 +46,7 @@ ruff check . && ruff format --check .
 
 ## About
 
-Sean Pesin and Claude built this template together.
+I started this template in December 2026 for my own energy projects. Built with Claude.
 
 ## License
 
